@@ -1,0 +1,7 @@
+.gitignore
+.zipignore
+.vscode
+.git
+raws
+info.md
+package.sh
