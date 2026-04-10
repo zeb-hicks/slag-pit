@@ -10,7 +10,7 @@ function slag_pit_main_animation(direction)
       util.sprite_load(
         "__slag-pit__/graphics/entities/" .. direction .. "/slag-pit",
         {
-          animation_speed = 1.0,
+          animation_speed = 2.0,
           repeat_count = 120,
           scale = 0.5,
         }
@@ -18,7 +18,7 @@ function slag_pit_main_animation(direction)
       util.sprite_load(
         "__slag-pit__/graphics/entities/" .. direction .. "/slag-pit-working",
         {
-          animation_speed = 1.0,
+          animation_speed = 2.0,
           frame_count = 120,
           scale = 0.5,
         }
@@ -27,7 +27,7 @@ function slag_pit_main_animation(direction)
         "__slag-pit__/graphics/entities/" .. direction .. "/slag-pit-shadow",
         {
           draw_as_shadow = true,
-          animation_speed = 1.0,
+          animation_speed = 2.0,
           repeat_count = 120,
           scale = 0.5,
         }
@@ -43,7 +43,7 @@ function slag_pit_working_animation(direction)
     {
       draw_as_glow = true,
       blend_mode = "additive",
-      animation_speed = 1.0,
+      animation_speed = 2.0,
       frame_count = 120,
       scale = 0.5,
     }
@@ -93,8 +93,10 @@ data:extend({
     close_sound = sounds.steam_close,
     crafting_categories = { "slag-pit" },
     hit_effects = hit_effects.entity(),
+    dying_explosion = "medium-explosion",
     crafting_speed = 0.5,
     fixed_recipe = "lava-to-slag",
+    show_recipe_icon = false,
     vector_to_place_result = { 2.1, -0.5 },
     source_inventory_size = 1,
     input_inventory_size = 1,
