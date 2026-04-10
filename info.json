@@ -1,0 +1,16 @@
+{
+  "name": "slag-pit",
+  "version": "0.1.0",
+  "title": "Slag Pit",
+  "description": "Adds a new entity, the Slag Pit, that facilitates early primitive lava processing.",
+  "author": "Nimphious",
+  "contact": "Nimphious@gmail.com",
+  "website": "https://nimphio.us/factorio/slag-pit",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base >= 2.0",
+    "space-age >= 2.0",
+    "?quality >= 2.0"
+  ],
+  "spoiling_required": true
+}
