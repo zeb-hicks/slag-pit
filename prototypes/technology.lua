@@ -4,14 +4,9 @@ data:extend({
     name = "slag-processing",
     icons = {
       {
-        icon = "__space-age__/graphics/technology/vulcanus.png",
+        icon = "__slag-pit__/graphics/technology/slag-processing.png",
         icon_size = 256,
-      },
-      {
-        icon = "__space-age__/graphics/icons/fluid/lava.png",
-        icon_size = 64,
         scale = 1.0,
-        shift = { 24, 24 },
       },
     },
     effects = {

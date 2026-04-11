@@ -8,7 +8,7 @@ data:extend({
         name = "lava-to-slag",
         hidden = true,
         category = "slag-pit",
-        icon = "__slag-pit__/graphics/icons/lava-to-slag.png",
+        icon = "__slag-pit__/graphics/recipes/lava-to-slag.png",
         energy_required = 1,
         ingredients =
         {
