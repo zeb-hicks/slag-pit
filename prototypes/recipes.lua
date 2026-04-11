@@ -25,7 +25,7 @@ data:extend({
     {
         type = "recipe",
         name = "slag-pit",
-        icon = "__slag-pit__/graphics/icons/slag-pit.png",
+        icon = "__slag-pit__/graphics/items/slag-pit.png",
         enabled = false,
         energy_required = 4,
         ingredients =

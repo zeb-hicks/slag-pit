@@ -3,14 +3,14 @@ local item_tints = require("__base__.prototypes.item-tints")
 
 function make_slag(type)
   local levels = 5
-  local variants = 1
+  local variants = 4
   for l = 1, levels do
     local pictures = {}
     for v = 1, variants do
       table.insert(pictures, {
         layers = {
-          { size = 64, filename = "__slag-pit__/graphics/items/slag" .. v .. "-" .. l .. ".png", scale = 0.5 },
-          { size = 64, filename = "__slag-pit__/graphics/items/slag" .. v .. "-" .. l .. "-light.png", scale = 0.5, draw_as_light = true },
+          { size = 64, filename = "__slag-pit__/graphics/items/slag" .. v .. ".png", scale = 0.5 },
+          { size = 64, filename = "__slag-pit__/graphics/items/slag" .. v .. "-" .. l .. "-glow.png", scale = 0.5, draw_as_glow = true },
         }
       })
     end
@@ -26,7 +26,7 @@ function make_slag(type)
       {
         type = "item",
         name = name,
-        icon = "__slag-pit__/graphics/items/slag1-1.png",
+        icon = "__slag-pit__/graphics/items/slag1.png",
         pictures = pictures,
         subgroup = "raw-resource",
         order = "s[slag-ore]-" .. type:sub(1, 1) .. "[" .. type .. "]",
