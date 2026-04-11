@@ -17,9 +17,9 @@ data:extend({
         },
         results =
         {
-            { type = "item", name = "slag-iron-ore", amount = 1, probability = 0.75 },
-            { type = "item", name = "slag-copper-ore", amount = 1, probability = 0.45 },
-            { type = "item", name = "slag-stone", amount = 1, probability = 0.9 },
+            { type = "item", name = "slag-iron-ore", amount = 1, probability = 0.85 },
+            { type = "item", name = "slag-copper-ore", amount = 1, probability = 0.65 },
+            { type = "item", name = "slag-stone", amount = 1, probability = 1.0 },
         },
     },
     {
