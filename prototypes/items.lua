@@ -26,7 +26,10 @@ function make_slag(type)
       {
         type = "item",
         name = name,
-        icon = "__slag-pit__/graphics/items/slag1.png",
+        icons = {
+          { icon = "__slag-pit__/graphics/items/slag1-" .. l .. "-composite.png" },
+          { icon = "__base__/graphics/icons/" .. type .. ".png", scale = 0.25, shift = {8, 8} },
+        },
         pictures = pictures,
         subgroup = "raw-resource",
         order = "s[slag-ore]-" .. type:sub(1, 1) .. "[" .. type .. "]",
